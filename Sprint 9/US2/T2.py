@@ -45,4 +45,4 @@ print(rex == "Rex")
 
 
 
-# Zonder de controle op isinstance(other, Pet) gaf 'rex == "Rex"' een AttributeError:
+# Zonder de controle op isinstance(other, Pet) gaf 'rex == "Rex"' een AttributeError:e
