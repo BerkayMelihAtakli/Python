@@ -34,5 +34,5 @@ except TypeError as error:
 
 # == kijkt standaard naar de plek in het geheugen, niet naar de inhoud.
 # in gebruikt achter de schermen == en vindt daardoor niets.
-# sorted() werkt niet omdat de class Pet geen regel heeft die bepaalt welk object "kleiner" (<) is.
+# sorted() werkt niet omdat de class Pet geen regel heeft die bepaalt welk object (<) is.
 
